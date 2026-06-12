@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv/
+*.egg-info/
+dist/
+build/
+
+# Models
+models/
+*.bin
+*.pt
+*.pth
+*.onnx
+
+# Temp files
+temp_uploads/
+uploads/
+*.wav
+*.mp3
+temp/
+tmp/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+frontend/node_modules/
+backend/venv/
+__pycache__/
+*.pyc
+.env
